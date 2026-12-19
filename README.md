@@ -1,5 +1,7 @@
 # LocalKit — 产品展示站
 
+在线站点：**https://renzhifan.github.io/localkit-site/**（由 GitHub Pages 从 `master` 分支根目录自动构建发布）
+
 Vela、Markdown Flow Studio、Text Diff Studio 三款 macOS 应用及其 Chrome 扩展的静态展示站。
 
 纯静态 HTML / CSS / JS，零构建、零外部依赖，直接打开 `index.html` 或丢到任意静态托管即可。
