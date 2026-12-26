@@ -27,12 +27,12 @@ localkit-site/
 ```js
 // 夸克网盘分享链接与提取码
 downloadLinks: {
-  "vela": "https://pan.quark.cn/s/3ffa5ef0c048",
+  "vela": "https://pan.quark.cn/s/4a49f92cbce3",
   "markdown-flow-studio": "https://pan.quark.cn/s/778c959477bf",
   "text-diff-studio": "https://pan.quark.cn/s/0b238ee57700"
 },
 downloadCodes: {
-  "vela": "Chtz",
+  "vela": "4BYC",
   "markdown-flow-studio": "ySGR",
   "text-diff-studio": "ehWY"
 },
